@@ -7,3 +7,24 @@
 
 /* Actual product price display */
 .old-price{color:#888;font-size:.82em;font-weight:400;margin-left:6px}.discount-note{display:inline-block;color:#327a43;font-weight:700;margin:5px 0 7px}
+
+
+/* 7ONE PREMIUM DEPTH / 3D VISUAL REFRESH */
+:root{--gold:#d8b16d;--ink:#08090c;--cream:#f3f0e9}
+body{background:radial-gradient(ellipse at 50% -10%,#29231a 0,#101114 38%,#08090c 78%);color:#f8f5ef}
+.topline{background:linear-gradient(100deg,#6f4d1d,#e1bd79,#775322);color:#090909;box-shadow:0 5px 22px #d7ae6040}
+.header{background:rgba(8,9,12,.88);backdrop-filter:blur(18px);border-bottom:1px solid #d4ad6745;box-shadow:0 12px 35px #0008}
+.header nav a{transition:color .25s,transform .25s}.header nav a:hover{transform:translateY(-2px)}
+.cart-button,.btn{border:1px solid #f0d59a;background:linear-gradient(135deg,#f0d79e,#a87832);color:#17110a;box-shadow:0 8px 0 #684719,0 15px 28px #0008;transform:translateY(0);transition:transform .2s,box-shadow .2s}
+.cart-button:active,.btn:active{transform:translateY(5px);box-shadow:0 3px 0 #684719,0 8px 16px #0008}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 78% 48%,#594323 0,#201a12 28%,#0a0b0e 68%);min-height:640px;border-bottom:1px solid #c49a5540}
+.hero:before{content:"";position:absolute;z-index:-1;width:430px;height:430px;right:8%;top:12%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5d99a,#a87935 32%,#3a2814 58%,#08090c 72%);filter:drop-shadow(0 35px 35px #000);opacity:.32;transform:rotateX(58deg) rotateZ(-22deg);box-shadow:inset -25px -25px 55px #000b,0 0 90px #c08a3d35}
+.hero:after{content:"7ONE";position:absolute;z-index:-1;right:5%;bottom:5%;font-family:Georgia,serif;font-size:clamp(100px,22vw,270px);font-weight:800;letter-spacing:-.09em;color:#ffffff08;text-shadow:0 2px 0 #ffffff10,0 12px 22px #000}
+.hero h1{color:#fff;text-shadow:0 4px 0 #6c542e,0 12px 28px #000;letter-spacing:-1px}.hero h1 em{color:#e5bf7d;text-shadow:0 2px 0 #765326,0 9px 25px #000}
+section{position:relative}section h2{color:#f2e7d2;text-shadow:0 3px 0 #382b19,0 8px 20px #000;letter-spacing:.3px}
+.category,.product{background:linear-gradient(145deg,#25262a,#111216 65%,#08090c);color:#f7f2e9;border:1px solid #c59b5c55;border-radius:20px;box-shadow:10px 12px 0 #050506,0 20px 35px #0009,inset 1px 1px 0 #ffffff18;transform:perspective(900px) rotateX(2deg);transition:transform .28s,box-shadow .28s,border-color .28s}
+.category:hover,.product:hover{transform:perspective(900px) rotateX(0) translateY(-9px) rotateY(-2deg);border-color:#e5c17e;box-shadow:14px 20px 0 #050506,0 28px 45px #000b,inset 1px 1px 0 #ffffff24}
+.product{overflow:hidden;padding:14px}.product img{border-radius:14px;filter:saturate(1.04);box-shadow:0 10px 24px #0008}.product h3{color:#fff}.product .price{color:#f0cb85}.product button{background:linear-gradient(135deg,#f0d79e,#a87832);color:#15100a;border:0;border-radius:12px;padding:12px 18px;font-weight:800;box-shadow:0 5px 0 #684719,0 10px 18px #0008;transition:transform .2s}.product button:active{transform:translateY(4px);box-shadow:0 1px 0 #684719}
+footer{background:linear-gradient(180deg,#17130d,#07080a);border-top:1px solid #c49a5555;color:#e9dfce}
+#cartPanel{background:#17181c;color:#fff;border:1px solid #c49a5570;box-shadow:0 25px 65px #000c}
+@media(max-width:700px){.hero{min-height:560px;padding:55px 7%;grid-template-columns:1fr}.hero:before{width:280px;height:280px;right:-65px;top:32%;opacity:.25}.header{padding:0 5%;height:72px}.header nav{background:#111216;border:1px solid #c49a5555;box-shadow:0 18px 35px #000b}.category,.product{box-shadow:6px 8px 0 #050506,0 14px 25px #0009}.category:hover,.product:hover{transform:translateY(-5px)}}
