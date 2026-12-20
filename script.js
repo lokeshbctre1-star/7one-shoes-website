@@ -7,7 +7,10 @@ const STORE = {
 
 // Only the selected 4th product is listed.
 const products = [
- {id:1,name:"White & Black Casual Shoe",category:"Casual",price:1439,originalPrice:1599,discount:"10% OFF",size:"6, 7, 8, 9, 10",tag:"10% OFF",image:"product-samba.jpeg",desc:"White and black casual low-top shoe. Please confirm size availability with 7ONE before ordering."}
+ {id:1,name:"White & Black Casual Shoe",category:"Casual",price:1439,originalPrice:1599,discount:"10% OFF",size:"6, 7, 8, 9, 10",tag:"10% OFF",image:"product-samba.jpeg",desc:"White and black casual low-top shoe. Please confirm size availability with 7ONE before ordering."},
+ {id:2,name:"Red Sports Sneaker",category:"Sports",price:1619,originalPrice:1799,discount:"10% OFF",size:"6, 7, 8, 9, 10",tag:"10% OFF",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",desc:"Bold red sports sneaker for an energetic everyday look. Please confirm stock before ordering."},
+ {id:3,name:"Black Performance Sneaker",category:"Sports",price:1799,originalPrice:1999,discount:"10% OFF",size:"6, 7, 8, 9, 10",tag:"10% OFF",image:"https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85",desc:"Versatile black sneaker with a sporty look. Please confirm stock before ordering."},
+ {id:4,name:"White Everyday Sneaker",category:"Sneakers",price:1349,originalPrice:1499,discount:"10% OFF",size:"6, 7, 8, 9, 10",tag:"10% OFF",image:"https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85",desc:"Clean white everyday sneaker style. Please confirm stock before ordering."}
 ];
 let cart = [];
 let activeCategory = "All";
