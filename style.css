@@ -4,3 +4,6 @@
 .brand-logo{display:block!important;width:160px!important;height:54px!important;max-width:38vw!important;max-height:54px!important;object-fit:contain!important;flex:0 0 auto!important}
 .footer-brand .brand-logo{width:150px!important;height:48px!important;max-height:48px!important}
 @media(max-width:600px){.brand-logo{width:135px!important;height:46px!important;max-width:40vw!important;max-height:46px!important}.footer-brand .brand-logo{width:135px!important;height:44px!important;max-height:44px!important}}
+
+/* Actual product price display */
+.old-price{color:#888;font-size:.82em;font-weight:400;margin-left:6px}.discount-note{display:inline-block;color:#327a43;font-weight:700;margin:5px 0 7px}
